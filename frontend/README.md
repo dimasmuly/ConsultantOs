@@ -1,5 +1,7 @@
 # ConsultingOS — Frontend
 
+**Live demo:** https://dimasmuly.github.io/ConsultantOs/
+
 Frontend for ConsultingOS (BPRD v2.0): a B2B multi-tenant SaaS for consulting companies.
 It covers both business environments:
 
